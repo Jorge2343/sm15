@@ -1,0 +1,8 @@
+C:\Users\UCLAB527\source\repos\fd\fd\bin\Debug\fd.exe.config
+C:\Users\UCLAB527\source\repos\fd\fd\bin\Debug\fd.exe
+C:\Users\UCLAB527\source\repos\fd\fd\bin\Debug\fd.pdb
+C:\Users\UCLAB527\source\repos\fd\fd\obj\Debug\fd.csproj.AssemblyReference.cache
+C:\Users\UCLAB527\source\repos\fd\fd\obj\Debug\fd.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB527\source\repos\fd\fd\obj\Debug\fd.exe
+C:\Users\UCLAB527\source\repos\fd\fd\obj\Debug\fd.pdb
+C:\Users\UCLAB527\source\repos\fd\fd\obj\Debug\fd.exe.config
